@@ -11,9 +11,9 @@
 Summary:	%{languageenglazy} files for aspell
 Name:		aspell-%{languagecode}
 Version:	0.06.2
-Release:	12
+Release:	13
 Group:		System/Internationalization
-Url:		https://aspell.net/
+Url:		https://ftp.gnu.org/gnu/aspell/dict/
 License:	GPLv2
 Source0:	http://ftp.gnu.org/gnu/aspell/dict/%{languagecode}/%{fname}-%{src_ver}.tar.bz2
 
